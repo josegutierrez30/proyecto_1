@@ -20,8 +20,16 @@ header h1 {
 }
 
 .container {
-    width: 400px;
     margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.container article{
+    width: 400px;
 }
 
 section article {
